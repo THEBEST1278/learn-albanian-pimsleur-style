@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 804 recorded so far.
+For a woman: these are the forms a woman says. 0 of 837 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -994,3 +994,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4b87264224` | mbret | mbret | name of mb (letter) |  |
 | `8a9c72065a` | Mbret. | mbret. | example for mb: A king. |  |
 | `2e29e5348f` | ndihmë | NDEEH-muh | name of nd, ng (letter) |  |
+
+## Short texts
+
+| File name | Albanian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `673c687129` | hapur | HAH-poor | Signs in town: Open |  |
+| `d7196e78ff` | sot mbyllur | sot MBÜ-lloor | Signs in town: Closed today |  |
+| `d51dbc4d7a` | dalja | DAHL-yah | Signs in town: Exit |  |
+| `9ccab1a6d4` | banjo | BAH-nyo | Signs in town: Toilet |  |
+| `b93ae7dcf8` | farmaci | fahr-MAH-tsee | Signs in town: Pharmacy |  |
+| `4cf5604098` | përshëndetje! më quajnë Elira. | puhr-shuhn-DEH-tyeh! muh KYOO-igh-nuh eh-LEE-rah. | Elira introduces herself: Hello! My name is Elira. |  |
+| `e61958b751` | jetoj në Tiranë. | yeh-TOY nuh tee-RAH-nuh. | Elira introduces herself: I live in Tirana. |  |
+| `2ab86ba4b6` | jam tridhjetë vjeç dhe jam mësuese. | yahm treedh-YEH-tuh vyech dheh yahm muh-SOO-e-seh. | Elira introduces herself: I'm thirty, and I'm a teacher. |  |
+| `f6f5bb58c1` | jam e martuar dhe kam dy fëmijë. | yahm eh mahr-TOO-ahr dheh kahm dü fuh-MEE-yuh. | Elira introduces herself: I'm married and I have two children. |  |
+| `78e0fca2c2` | më pëlqen muzika. | muh puhl-KYEN moo-ZEE-kah. | Elira introduces herself: I like music. |  |
+| `4fc09202db` | shko në pazar, të lutem. | shko nuh pah-ZAHR, tuh LOO-tem. | A shopping list: Please go to the market. |  |
+| `1eba0b7668` | na duhen bukë, qumësht dhe vezë. | nah doo-HEN BOO-kuh, KYOO-muhsht dheh VEH-zuh. | A shopping list: We need bread, milk and eggs. |  |
+| `f8eaa91e5c` | dhe një kilogram domate. | dheh nyuh kee-lo-GRAHM do-MAH-teh. | A shopping list: And a kilo of tomatoes. |  |
+| `d8efeea59e` | mos bli peshk: është shumë shtrenjtë. | mos blee peshk: UHSH-tuh SHOO-muh SHTRENY-tuh. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `b64e1ea9bf` | faleminderit! shihemi në mbrëmje. | fah-le-meen-DE-reet! SHEE-heh-mee nuh MBRUHM-yeh. | A shopping list: Thank you! See you this evening. |  |
+| `29e71d5ffa` | përshëndetje! tani jam në Durrës. | puhr-shuhn-DEH-tyeh! tah-NEE yahm nuh DOO-rruhs. | A message from Durrës: Hi! I'm in Durrës now. |  |
+| `5ff24b7139` | jam këtu për herë të parë dhe është shumë bukur. | yahm kuh-TOO puhr HEH-ruh tuh PAH-ruh dheh UHSH-tuh SHOO-muh BOO-koor. | A message from Durrës: This is my first time here, and it's very beautiful. |  |
+| `a934846d47` | dje shkova në muze. | dyeh SHKO-vah nuh moo-ZEH. | A message from Durrës: Yesterday I went to the museum. |  |
+| `cf066fe1af` | ushqimi është shumë i mirë dhe është lirë. | oosh-KYEE-mee UHSH-tuh SHOO-muh ee MEE-ruh dheh UHSH-tuh LEE-ruh. | A message from Durrës: The food is very good, and it's cheap. |  |
+| `fc1b2acf88` | nesër do të bjerë shi, prandaj po rri në hotel. | NEH-suhr do tuh BYEH-ruh shee, prahn-DIGH po rree nuh ho-TEL. | A message from Durrës: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `a890460463` | më ka marrë malli për ty! | muh kah MAH-rruh MAH-llee puhr tü! | A message from Durrës: I miss you! |  |
+| `251b9903be` | përshëndetje, zemra ime! si je sot? | puhr-shuhn-DEH-tyeh, ZEM-rah EE-meh! see yeh sot? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `6df2643cde` | mami thotë se ke temperaturë. | MAH-mee THO-tuh seh keh tem-peh-rah-TOO-ruh. | A message from Grandma: Your mum says you have a fever. |  |
+| `0e7dafea47` | pi çaj dhe fli shumë. | pee chigh dheh flee SHOO-muh. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `4bfcb8ef1a` | mos shko në punë nesër. | mos shko nuh POO-nuh NEH-suhr. | A message from Grandma: Don't go to work tomorrow. |  |
+| `c31a59653b` | po lutem për ty. | po LOO-tem puhr tü. | A message from Grandma: I'm praying for you. |  |
+| `589c804931` | shërim të shpejtë! Zoti të bekoftë! | shuh-REEM tuh SHPAY-tuh! ZO-tee tuh beh-KOF-tuh! | A message from Grandma: Get well soon. God bless you! |  |
+| `c548e91127` | një ditë Drita shkoi në pazar. | nyuh DEE-tuh DREE-tah SHKO-ee nuh pah-ZAHR. | The lost wallet: One day Drita went to the market. |  |
+| `0afdef732d` | papritur ajo tha: "ku është portofoli im?" | pah-PREE-toor ah-YO thah: "koo UHSH-tuh por-to-FO-lee eem?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `1e348718ce` | ajo ishte shumë e shqetësuar. | ah-YO EESH-teh SHOO-muh eh shkyeh-tuh-SOO-ahr. | The lost wallet: She was very worried. |  |
+| `9714e862f1` | një burrë tha: "a është ky portofoli juaj?" | nyuh BOO-rruh thah: "ah UHSH-tuh kü por-to-FO-lee yoo-IGH?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `c11b0af2a9` | "po! faleminderit!" tha Drita. | "po! fah-le-meen-DE-reet!" thah DREE-tah. | The lost wallet: “Yes! Thank you!” said Drita. |  |
+| `c21829edce` | në fund ajo ishte e lumtur. "falë Zotit!" | nuh foond ah-YO EESH-teh eh LOOM-toor. "FAH-luh ZO-teet!" | The lost wallet: In the end she was happy. “Thank God!” |  |

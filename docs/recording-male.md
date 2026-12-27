@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 804 recorded so far.
+For a man: these are the forms a man says. 0 of 820 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -994,3 +994,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `4b87264224` | mbret | mbret | name of mb (letter) |  |
 | `8a9c72065a` | Mbret. | mbret. | example for mb: A king. |  |
 | `2e29e5348f` | ndihmë | NDEEH-muh | name of nd, ng (letter) |  |
+
+## Short texts
+
+| File name | Albanian | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `673c687129` | hapur | HAH-poor | Signs in town: Open |  |
+| `d7196e78ff` | sot mbyllur | sot MBÜ-lloor | Signs in town: Closed today |  |
+| `d51dbc4d7a` | dalja | DAHL-yah | Signs in town: Exit |  |
+| `9ccab1a6d4` | banjo | BAH-nyo | Signs in town: Toilet |  |
+| `b93ae7dcf8` | farmaci | fahr-MAH-tsee | Signs in town: Pharmacy |  |
+| `4d82f1ef30` | përshëndetje! më vjen keq, jam vonë. | puhr-shuhn-DEH-tyeh! muh vyen keky, yahm VO-nuh. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `3260a74169` | po bie shumë shi. | po BEE-eh SHOO-muh shee. | A friend who's late: It's raining a lot. |  |
+| `49bb2b785e` | jam në autobus. | yahm nuh ah-oo-to-BOOS. | A friend who's late: I'm on the bus. |  |
+| `8454e50b25` | pas dhjetë minutash jam në kafene. | pahs DHYEH-tuh mee-NOO-tahsh yahm nuh kah-FEH-neh. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `4e70cee79f` | kam shumë uri! shihemi! | kahm SHOO-muh oo-REE! SHEE-heh-mee! | A friend who's late: I'm very hungry! See you soon! |  |
+| `c548e91127` | një ditë Drita shkoi në pazar. | nyuh DEE-tuh DREE-tah SHKO-ee nuh pah-ZAHR. | The lost wallet: One day Drita went to the market. |  |
+| `0afdef732d` | papritur ajo tha: "ku është portofoli im?" | pah-PREE-toor ah-YO thah: "koo UHSH-tuh por-to-FO-lee eem?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `1e348718ce` | ajo ishte shumë e shqetësuar. | ah-YO EESH-teh SHOO-muh eh shkyeh-tuh-SOO-ahr. | The lost wallet: She was very worried. |  |
+| `9714e862f1` | një burrë tha: "a është ky portofoli juaj?" | nyuh BOO-rruh thah: "ah UHSH-tuh kü por-to-FO-lee yoo-IGH?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `c11b0af2a9` | "po! faleminderit!" tha Drita. | "po! fah-le-meen-DE-reet!" thah DREE-tah. | The lost wallet: “Yes! Thank you!” said Drita. |  |
+| `c21829edce` | në fund ajo ishte e lumtur. "falë Zotit!" | nuh foond ah-YO EESH-teh eh LOOM-toor. "FAH-luh ZO-teet!" | The lost wallet: In the end she was happy. “Thank God!” |  |

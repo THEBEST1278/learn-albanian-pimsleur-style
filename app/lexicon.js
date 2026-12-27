@@ -796,3 +796,19 @@ return {
   "është": L("is", ["is", "it's"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "banjo": { en: "a bathroom, a toilet", match: ["toilet"] },
+  "farmaci": { en: "a pharmacy", match: ["pharmacy"] },
+  "shko": { en: "go!", match: ["go"] },
+  "duhen": { en: "are needed (na duhen: we need)", match: [] },
+  "bli": { en: "buy!", match: ["buy"] },
+  "ushqimi": { en: "the food", match: ["the food"] },
+  "fli": { en: "sleep!", match: ["sleep"] },
+  "shkoi": { en: "(he, she) went", match: ["went"] },
+  "tha": { en: "(he, she) said", match: ["said"] },
+  "portofoli": { en: "the wallet", match: ["wallet"] },
+  "burrë": { en: "a man", match: ["a man"] },
+  "juaj": { en: "your (politely)", match: ["your"] },
+});
