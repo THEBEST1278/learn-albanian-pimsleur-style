@@ -32,6 +32,8 @@ These are the phrases the author is least sure of:
 
 | Phrase id | Question |
 |---|---|
+| *wifi* | The voices say VIGH-figh. Or do people say WIGH-figh? |
+| *juaj*, *ruaj*, *rruaj*, *diell* | The guide says YOO-igh, ROO-igh, RROO-igh, DEE-ell: is the strong part right? |
 | the guide | Is the strong syllable in the right place in every word? |
 | `tung`, `hi-friend` | *Tungjatjeta*, *Ç'kemi*: used as the notes say? |
 | `nice-to-meet` | *Gëzohem!* alone: natural? |

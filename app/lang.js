@@ -10,9 +10,9 @@
   // Words the rules get wrong: words that are strong somewhere else, and borrowed words.
   const SAID = {
     "familjen": "fah-MEEL-yen", "kuqen": "KOO-kyen", "premten": "PREM-ten", "uri": "oo-REE", "shkuam": "SHKOO-ahm",
-    "gatuaj": "gah-TOO-igh", "paguaj": "pah-GOO-igh", "thuaj": "THOO-igh", "luaj": "LOO-igh", "luan": "LOO-ahn",
+    "gatuaj": "gah-TOO-igh", "juaj": "YOO-igh", "ruaj": "ROO-igh", "rruaj": "RROO-igh", "diell": "DEE-ell", "paguaj": "pah-GOO-igh", "thuaj": "THOO-igh", "luaj": "LOO-igh", "luan": "LOO-ahn",
     "gatuan": "gah-TOO-ahn", "majtas": "MIGH-tahs", "djathtas": "DYAHTH-tahs", "njëzet": "nyuh-ZET",
-    "kujdes": "kooy-DES", "rregull": "RREH-gooll", "wifi": "WIGH-figh", "flamuri": "flah-MOO-ree",
+    "kujdes": "kooy-DES", "rregull": "RREH-gooll", "wifi": "VIGH-figh", "flamuri": "flah-MOO-ree",
     "flamurit": "flah-MOO-reet", "atij": "ah-TEE", "tatë": "TAH-tuh", "qëllim": "kyuh-LLEEM",
     "bariu": "bah-REE-oo", "punëtor": "poo-nuh-TOR", "gëzuar": "guh-ZOO-ahr", "ai": "igh", "ajo": "ah-YO",
     "këtu": "kuh-TOO", "atje": "aht-YEH", "këtë": "kuh-TUH", "atë": "ah-TUH", "kështu": "kuhsh-TOO",
@@ -29,7 +29,7 @@
     "prindërit": "PREEN-duh-reet", "mësuese": "muh-SOO-e-seh", "shkëlqyeshëm": "shkuhl-KYÜ-e-shuhm",
     "shkëlqyer": "shkuhl-KYÜ-er", "gruaja": "GROO-ah-yah", "muajin": "MOO-igh-een", "muaj": "MOO-igh",
     "diel": "DEE-el", "dielën": "DEE-e-luhn", "dielli": "DEE-e-llee", "arrave": "AH-rrah-veh",
-    "mbajeni": "MBAH-ye-nee", "quajnë": "KYOO-igh-nuh", "wifi-t": "WIGH-fight", "alo": "ah-LO",
+    "mbajeni": "MBAH-ye-nee", "quajnë": "KYOO-igh-nuh", "wifi-t": "VIGH-fight", "alo": "ah-LO",
     "mamaja": "mah-MAH-yah", "dymbëdhjetë": "düm-buh-DHYE-tuh", "njëmbëdhjetë": "nyuhm-buh-DHYE-tuh",
     "shëndet": "shuhn-DET", "spital": "spee-TAHL", "shkruani": "SHKROO-ah-nee", "ujërave": "OO-yuh-rah-veh",
     "faleminderit": "fah-le-meen-DE-reet", "edhe": "E-dheh", "fundjavë": "foond-YAH-vuh",

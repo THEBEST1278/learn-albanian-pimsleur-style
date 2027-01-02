@@ -15,9 +15,29 @@ def lower(s):
     return s.lower()
 
 
+# Albanian is read as written, except these: the voices say "eefee", and lose themselves in the capitals of SIM.
+SPOKEN = {'wifi': 'vajfaj', 'wifi-t': 'vajfajt', 'SIM': 'sim'}
+
+
 def tts(text):
-    """The text as the voice is given it (Albanian is read as written)."""
-    return text
+    """The text as the voice is given it."""
+    def say(m):
+        w = m[0] if m[0] in SPOKEN else lower(m[0])
+        return m[0] if w not in SPOKEN else SPOKEN[w].capitalize() if m[0] == w.capitalize() else SPOKEN[w]
+    return WORD_RE.sub(say, text)
+
+
+def on_screen(text, timing):
+    """Timing (four numbers a word: start, end, end in the text, units) of a text said with SPOKEN words, put back
+    on the words on screen: "i e" is one word there."""
+    words = [(m.end(), len(WORD_RE.findall(tts(m[0])))) for m in WORD_RE.finditer(text)]
+    if tts(text) == text or len(timing) != 4 * sum(n for _, n in words):
+        return timing
+    out, i = [], 0
+    for end, n in words:
+        out += [timing[4 * i], timing[4 * (i + n - 1) + 1], end, 1]
+        i += n
+    return out
 
 
 def word_ends(text):

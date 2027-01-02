@@ -358,7 +358,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `fde692a551` | Për një natë. | puhr nyuh NAH-tuh. | for one night |  |
 | `d76f4091cf` | A është i përfshirë mëngjesi? | ah UHSH-tuh ee puhrf-SHEE-ruh muhn-GYEH-see? | is breakfast included? |  |
 | `a41a111daa` | Çelësin, ju lutem. | CHE-luh-seen, yoo LOO-tem. | the key, please |  |
-| `8ca815dab6` | Cili është fjalëkalimi i wifi-t? | TSEE-lee UHSH-tuh fyah-luh-kah-LEE-mee ee WIGH-fight? | what's the wifi password? |  |
+| `8ca815dab6` | Cili është fjalëkalimi i wifi-t? | TSEE-lee UHSH-tuh fyah-luh-kah-LEE-mee ee VIGH-fight? | what's the wifi password? |  |
 | `3c3ec36233` | Kur duhet ta lë dhomën? | koor DOO-het tah luh DHO-muhn? | when do I have to leave the room? |  |
 | `d0e88b9994` | Edhe një peshqir, ju lutem. | E-dheh nyuh pesh-KYEER, yoo LOO-tem. | one more towel, please |  |
 | `4335190436` | S'ka ujë të ngrohtë. | skah OO-yuh tuh NGROH-tuh. | there's no hot water |  |
@@ -469,7 +469,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `3ffb1f6423` | E martë, e mërkurë. | eh MAHR-tuh, eh muhr-KOO-ruh. | Tuesday, Wednesday |  |
 | `6d84f64924` | E enjte, e premte. | eh ENY-teh, eh PREM-teh. | Thursday, Friday |  |
 | `46af4dfc49` | E shtunë, e diel. | eh SHTOO-nuh, eh DEE-el. | Saturday, Sunday |  |
-| `03e0b5013d` | Diell | dee-ELL | example in the note for: Saturday, Sunday |  |
+| `03e0b5013d` | Diell | DEE-ell | example in the note for: Saturday, Sunday |  |
 | `464fb3cddf` | Çfarë dite është sot? | CHFAH-ruh DEE-teh UHSH-tuh sot? | what day is it today? |  |
 | `cb26aee9f1` | Javën tjetër. | YAH-vuhn TYEH-tuhr. | next week |  |
 | `ed79bdcf91` | Çdo ditë. | chdo DEE-tuh. | every day |  |
@@ -1029,6 +1029,6 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `c548e91127` | një ditë Drita shkoi në pazar. | nyuh DEE-tuh DREE-tah SHKO-ee nuh pah-ZAHR. | The lost wallet: One day Drita went to the market. |  |
 | `0afdef732d` | papritur ajo tha: "ku është portofoli im?" | pah-PREE-toor ah-YO thah: "koo UHSH-tuh por-to-FO-lee eem?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
 | `1e348718ce` | ajo ishte shumë e shqetësuar. | ah-YO EESH-teh SHOO-muh eh shkyeh-tuh-SOO-ahr. | The lost wallet: She was very worried. |  |
-| `9714e862f1` | një burrë tha: "a është ky portofoli juaj?" | nyuh BOO-rruh thah: "ah UHSH-tuh kü por-to-FO-lee yoo-IGH?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `9714e862f1` | një burrë tha: "a është ky portofoli juaj?" | nyuh BOO-rruh thah: "ah UHSH-tuh kü por-to-FO-lee YOO-igh?" | The lost wallet: A man said: “Is this your wallet?” |  |
 | `c11b0af2a9` | "po! faleminderit!" tha Drita. | "po! fah-le-meen-DE-reet!" thah DREE-tah. | The lost wallet: “Yes! Thank you!” said Drita. |  |
 | `c21829edce` | në fund ajo ishte e lumtur. "falë Zotit!" | nuh foond ah-YO EESH-teh eh LOOM-toor. "FAH-luh ZO-teet!" | The lost wallet: In the end she was happy. “Thank God!” |  |
